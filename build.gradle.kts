@@ -28,7 +28,7 @@ dependencies {
 
     implementation(libs.konfig)
 
-    implementation("io.getunleash:unleash-client-java:12.3.2")
+    implementation("io.getunleash:unleash-client-java:12.3.3")
 
     implementation(libs.kotlin.logging)
 
